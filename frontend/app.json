@@ -12,7 +12,7 @@
         },
         "android": {
             "package": "com.tccapp.trace",
-            "versionCode": 2,
+            "versionCode": 3,
             "adaptiveIcon": {
                 "backgroundColor": "#202020",
                 "foregroundImage": "./assets/android-icon-foreground.png",
