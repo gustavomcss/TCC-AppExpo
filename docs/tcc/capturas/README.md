@@ -64,7 +64,7 @@ Os dados são criados pelo script [`backend/seed/seed-demo.mjs`](../../../backen
 
 ### Receita rápida: deixar os dados de prontidão
 
-Os dados ficam sempre a um comando de distância: apagar, recriar ou renovar as datas, na produção ou numa instância local. Os comandos rodam em `backend/` (Node 22 ou mais novo e ImageMagick, `convert`, instalados). O servidor é o da `PB_URL` (por padrão, a produção, `pb.wizecode.com.br`).
+Os dados ficam sempre a um comando de distância: apagar, recriar ou renovar as datas, na produção ou numa instância local. Os comandos rodam em `backend/` (Node 22 ou mais novo e ImageMagick, `convert`, instalados). O servidor é o da `PB_URL` (por padrão, a produção, `tcc-pb.wizecode.com.br`).
 
 ```bash
 cd backend
@@ -162,7 +162,7 @@ As fotos das denúncias são imagens geradas (um painel com o odômetro mostrand
 
 ### Como rodar na produção
 
-Decisão do autor: popular a **produção** (`pb.wizecode.com.br`), para o banco já ter o uso fictício que será mostrado no TCC e na apresentação. O volume é pequeno e realista (cerca de 110 rotas em seis meses, ou 4 a 5 por semana entre seis motoristas e oito veículos, mais 13 denúncias e cerca de 100 registros de serviço), e o app já aponta para a produção, então as capturas saem direto dela.
+Decisão do autor: popular a **produção** (`tcc-pb.wizecode.com.br`), para o banco já ter o uso fictício que será mostrado no TCC e na apresentação. O volume é pequeno e realista (cerca de 110 rotas em seis meses, ou 4 a 5 por semana entre seis motoristas e oito veículos, mais 13 denúncias e cerca de 100 registros de serviço), e o app já aponta para a produção, então as capturas saem direto dela.
 
 Todos os comandos partem da raiz do checkout principal do repositório, e não de uma worktree: os arquivos do seed estão só nele. Durante o roteiro, **não troque de branch** nesse checkout, porque a pasta `backend/pb_hooks` dele é a que a produção monta.
 
@@ -174,7 +174,7 @@ Todos os comandos partem da raiz do checkout principal do repositório, e não d
 
 #### Passo 1: backup
 
-No painel (`https://pb.wizecode.com.br/_/`): **Settings, Backups, Initialize new backup**. Se algo sair do esperado, o backup restaura o estado atual.
+No painel (`https://tcc-pb.wizecode.com.br/_/`): **Settings, Backups, Initialize new backup**. Se algo sair do esperado, o backup restaura o estado atual.
 
 #### Passo 2: limpar os dados de teste
 

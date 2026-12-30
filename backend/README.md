@@ -6,7 +6,7 @@ O backend é um PocketBase autogerenciado. Toda regra de acesso e de integridade
 
 | Item              | Valor                                                          |
 | ----------------- | -------------------------------------------------------------- |
-| URL pública       | `https://pb.wizecode.com.br` (painel em `/_/`)                 |
+| URL pública       | `https://tcc-pb.wizecode.com.br` (painel em `/_/`)             |
 | Versão            | PocketBase v0.40.5                                             |
 | Onde roda         | Contêiner Docker gerenciado pelo Coolify, no servidor `wcs-01` |
 | HTTPS             | Cloudflare Tunnel até o contêiner                              |
@@ -33,7 +33,7 @@ O superadmin é o superuser do PocketBase. Ele entra só pelo painel `/_/`, fora
 Saúde da API pelo domínio público:
 
 ```bash
-curl -i https://pb.wizecode.com.br/api/health
+curl -i https://tcc-pb.wizecode.com.br/api/health
 ```
 
 A resposta esperada é `200` com `{"message":"API is healthy."}`.

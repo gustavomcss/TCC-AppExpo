@@ -21,7 +21,7 @@
  *
  *   HOOKS_DIR      hooks folder the server watches (default: ../pb_hooks, next to this folder)
  *   DEMO_DOMAIN    domain of the demo users' e-mails (default: trace.com)
- *   PB_URL         server (default https://pb.wizecode.com.br)
+ *   PB_URL         server (default https://tcc-pb.wizecode.com.br)
  *   SU_EMAIL       superuser e-mail (asked if empty)
  *   SU_PASS        superuser password (asked if empty, never stored)
  *   DEMO_PASSWORD  password of the demo users, at least 8 characters (asked if empty)
@@ -34,7 +34,7 @@ import { dirname, join } from "node:path";
 import { createInterface } from "node:readline";
 import { fileURLToPath } from "node:url";
 
-const PB_URL = (process.env.PB_URL || "https://pb.wizecode.com.br").replace(/\/$/, "");
+const PB_URL = (process.env.PB_URL || "https://tcc-pb.wizecode.com.br").replace(/\/$/, "");
 const DRY_RUN = process.env.DRY_RUN === "1";
 const CLEAN = process.argv.includes("--clean");
 const AUTO_HOOK = process.argv.includes("--auto-hook");

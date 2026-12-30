@@ -10,7 +10,7 @@
                 "buildType": "apk"
             },
             "env": {
-                "EXPO_PUBLIC_POCKETBASE_URL": "https://pb.wizecode.com.br"
+                "EXPO_PUBLIC_POCKETBASE_URL": "https://tcc-pb.wizecode.com.br"
             }
         }
     }

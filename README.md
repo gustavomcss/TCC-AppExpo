@@ -26,7 +26,7 @@ O superadmin é o superuser do PocketBase: fica fora do app, no painel `/_/`, e 
 
 O app precisa de um PocketBase para conversar. Escolha um caminho:
 
-- **A. Backend de produção** (`https://pb.wizecode.com.br`): não há nada para subir, mas é preciso uma conta existente (não há auto-cadastro). Peça um e-mail e uma senha ao responsável pelo projeto e pule para o [passo 2](#2-rodar-o-app).
+- **A. Backend de produção** (`https://tcc-pb.wizecode.com.br`): não há nada para subir, mas é preciso uma conta existente (não há auto-cadastro). Peça um e-mail e uma senha ao responsável pelo projeto e pule para o [passo 2](#2-rodar-o-app).
 - **B. Backend local** (recomendado para quem está começando): siga o passo 1 e o 2, e use o supervisor que você mesmo criar.
 
 ### 1. Subir o PocketBase local
@@ -94,14 +94,14 @@ Valores comuns:
 
 | Onde o app roda                         | `EXPO_PUBLIC_POCKETBASE_URL`                                |
 | --------------------------------------- | ----------------------------------------------------------- |
-| Produção (qualquer aparelho)            | `https://pb.wizecode.com.br`                                |
+| Produção (qualquer aparelho)            | `https://tcc-pb.wizecode.com.br`                            |
 | PocketBase local, celular com Expo Go   | `http://<IP do computador na rede>:8090` (mesma rede Wi-Fi) |
 | PocketBase local, emulador Android      | `http://10.0.2.2:8090`                                      |
 | PocketBase local, simulador iOS (macOS) | `http://127.0.0.1:8090`                                     |
 
 ## Build de distribuição (Android)
 
-O instalável do Android (`.apk`) é gerado na nuvem pelo **Expo Build**, com o perfil `production` de `frontend/eas.json`. O perfil já traz a URL do PocketBase de produção (`https://pb.wizecode.com.br`, HTTPS) em `EXPO_PUBLIC_POCKETBASE_URL`, então o `.env` local não entra no build. Essa URL é pública; senhas e tokens não existem no pacote nem no repositório (o app guarda só o token de sessão, no aparelho). A chave de assinatura (keystore) fica guardada na conta do Expo, nunca no repositório.
+O instalável do Android (`.apk`) é gerado na nuvem pelo **Expo Build**, com o perfil `production` de `frontend/eas.json`. O perfil já traz a URL do PocketBase de produção (`https://tcc-pb.wizecode.com.br`, HTTPS) em `EXPO_PUBLIC_POCKETBASE_URL`, então o `.env` local não entra no build. Essa URL é pública; senhas e tokens não existem no pacote nem no repositório (o app guarda só o token de sessão, no aparelho). A chave de assinatura (keystore) fica guardada na conta do Expo, nunca no repositório.
 
 Requisitos: conta gratuita em [expo.dev](https://expo.dev) e um aparelho Android.
 
